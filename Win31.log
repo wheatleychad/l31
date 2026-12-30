@@ -1,0 +1,91 @@
+=== 2026-12-24 18:39:18 ========================================================
+redumper (build: b778)
+
+arguments: disc --auto-detect --drive=disk4 --image-name=Win31 --retries=1 --speed=16
+warning: drive not found in the database
+warning: using generic drive
+
+drive information
+  path: disk4
+  inquiry: PIONEER - BD-RW BDR-XD05 (revision level: 3.01, vendor specific: 14/12/26 PIONEER)
+  configuration: GENERIC (read offset: +667, C2 shift: 0, pre-gap start: +0, read method: BE, sector order: DATA_C2_SUB)
+  profile: CD-R
+  read speed: 2822 KB
+
+image path: .
+image name: Win31
+
+*** DRIVE::DETECT (time check: 0s)
+
+GENERIC: auto-detected sector order: DATA_SUB
+
+*** DUMP (time check: 0s)
+
+disc TOC:
+  track 1 {  data }
+    index 01 { LBA:      0, MSF: 00:02:00 }
+  track A {  data }
+    index 01 { LBA: 100495, MSF: 22:21:70 }
+
+warning: unscrambled sector read
+media errors: 
+  SCSI: 588 samples
+  C2: 0 samples
+  Q: 24
+
+*** DUMP::EXTRA (time check: 549s)
+
+
+*** PROTECTION (time check: 0s)
+
+protection: none
+
+*** REFINE (time check: 0s)
+
+disc write offset: -667
+
+correction statistics: 
+  SCSI: 0 samples
+  C2: 0 samples
+  Q: 0 sectors
+
+*** DVDKEY (time check: 41s)
+
+
+*** SPLIT (time check: 0s)
+
+correcting P... done
+correcting Q... done
+
+final TOC:
+  track 1 {  data }
+    index 00 { LBA: [  -150 ..     -1], length:    150, MSF: 00:00:00-00:01:74 }
+    index 01 { LBA: [     0 .. 100494], length: 100495, MSF: 00:02:00-22:21:69 }
+  track A {  data }
+    index 01 { LBA: 100495, MSF: 22:21:70 }
+
+warning: TOC / QTOC mismatch, track length (track: 1, LBA: 100495 <=> 100494)
+warning: TOC / QTOC mismatch, nonexistent track in QTOC (track: A)
+
+final QTOC:
+  track 1 {  data }
+    index 00 { LBA: [  -150 ..     -1], length:    150, MSF: 00:00:00-00:01:74 }
+    index 01 { LBA: [     0 .. 100493], length: 100494, MSF: 00:02:00-22:21:68 }
+
+analyzing... done (time: 0s)
+
+data disc detected, offset configuration: 
+  LBA:     -1 ->      0, MSF: 00:02:00, count: 100494, offset: -667
+
+non-zero  TOC sample range: [   -88200 .. +59091060]
+non-zero data sample range: [    +8741 .. +59089805]
+Universal Hash (SHA-1): 140b52e71e9b414dbbb18719c31f2fe92993719a
+
+disc write offset: -667
+
+warning: incomplete pre-gap (session: 1, unavailable: 150/150)
+warning: lead-in starts with unavailable sector (session: 1)
+warning: lead-out ends with unavailable sector (session: 1)
+checking tracks
+errors detected, track: 1, sectors: {SKIP: 1, C2: 0}, samples: {SKIP: 588, C2: 0}
+error: data errors detected, unable to continue
